@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+   </head>
+<body>
+    <!-- Header avec Navigation -->
+    <header class="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">MON PORTFOLIO</div>
+          <ul class="nav-links">
+            <li>
+              <a href="#" class="nav-link active" data-page="home">Accueil</a>
+            </li>
+            <li><a href="#" class="nav-link" data-page="about">À Propos</a></li>
+            <li><a href="#" class="nav-link" data-page="work">Projets</a></li>
+            <li><a href="#" class="nav-link" data-page="resume">CV</a></li>
+            <li>
+              <a href="#" class="nav-link" data-page="contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Accueil -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="container">
+          <h1>Bienvenue sur mon Portfolio</h1>
+          <p>
+            Je suis un développeur passionné créant des expériences digitales
+            modernes et fonctionnelles
+          </p>
+          <a href="#" class="btn nav-link" data-page="about"
+            >Découvrir mon travail</a
+          >
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="main-content">
+          <div class="content-box">
+            <h2>Mes Compétences</h2>
+            <p>
+              Développement front-end et back-end, design UI/UX, et bien plus
+              encore. Explorez mes projets et mon parcours professionnel.
+            </p>
+          </div>
+
+          <div class="content-box">
+            <h2>Derniers Projets</h2>
+            <p>
+              Découvrez mes réalisations récentes dans le domaine du
+              développement web et mobile.
+            </p>
+            <a
+              href="#"
+              class="btn nav-link"
+              data-page="work"
+              style="margin-top: 1rem"
+              >Voir mes projets</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page À Propos -->
+    <section id="about" class="page">
+      <div class="container">
+        <div class="main-content">
+          <h1 class="page-title">À Propos de Moi</h1>
+
+          <div class="about-grid">
+            <div>
+              <img
+                src="image/naby.jpeg"
+                alt="Photo de profil"
+                class="profile-image"
+              />
+            </div>
+            <div class="content-box">
+              <h2>Qui suis-je ?</h2>
+              <p>
+                Je suis Mouhammad Sire Gaye, un développeur web passionné avec plus de 3ans
+                d'expérience dans la création de sites web responsives et
+                d'applications modernes.
+              </p>
+              <p>
+                Ma passion est de transformer des problèmes complexes en designs
+                simples et élégants qui offrent une excellente expérience
+                utilisateur.
+              </p>
+
+              <h2>Mes Spécialités</h2>
+              <ul style="margin-left: 1.5rem; margin-top: 1rem">
+                <li>Développement Front-end (HTML, CSS, JavaScript)</li>
+                <li>Frameworks modernes (React, Vue.js)</li>
+                <li>Design UI/UX</li>
+                </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page Projets -->
+    <section id="work" class="page">
+      <div class="container">
+        <div class="main-content">
+          <h1 class="page-title">Mes Projets</h1>
+
+          <div class="projects">
+            <div class="project">
+              <div class="project-image">PROJET 1</div>
+              <img
+                src="image/web.jpg"
+                alt="Photo de profil"
+                class="profile-image"
+              />
+              <div class="project-info">
+                <h3>Plateforme E-commerce</h3>
+                <p>
+                  Site e-commerce responsive avec fonctionnalités de filtrage,
+                  panier et paiement sécurisé.
+                </p>
+                <button class="btn" style="margin-top: 1rem">
+                  Voir le projet
+                </button>
+              </div>
+            </div>
+
+            <div class="project">
+              <div class="project-image">PROJET 2</div>
+              <img
+                src="image/téléchargement.jpg"
+                alt="Photo de profil"
+                class="profile-image"
+              />
+              <div class="project-info">
+                <h3>Application Fitness</h3>
+                <p>
+                  Application mobile pour suivre les entraînements, la nutrition
+                  et les progrès avec interface intuitive.
+                </p>
+                <button class="btn" style="margin-top: 1rem">
+                  Voir le projet
+                </button>
+              </div>
+            </div>
+
+            <div class="project">
+              <div class="project-image">PROJET 3</div>
+              <img
+                src="image/images dev.jpg"
+                alt="Photo de profil"
+                class="profile-image"
+              />
+              <div class="project-info">
+                <h3>Dashboard Analytics</h3>
+                <p>
+                  Tableau de bord business intelligence avec visualisation de
+                  données en temps réel.
+                </p>
+                <button class="btn" style="margin-top: 1rem">
+                  Voir le projet
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page CV -->
+    <section id="resume" class="page">
+      <div class="container">
+        <div class="main-content">
+          <h1 class="page-title">Mon Curriculum Vitae</h1>
+
+          <div class="content-box">
+            <h2>Formation</h2>
+            <ul style="margin-left: 1.5rem">
+              <li>
+                Bachelor (2021-2022)
+              </li>
+              <li>Développement Web full-stack- GOMYCODE (2025)</li>
+            </ul>
+
+            <h2>Expérience Professionnelle</h2>
+            <ul style="margin-left: 1.5rem">
+              <li>
+                Développeur Front-end Junior - Tech Solutions Inc.
+                </li>
+              <li>Développeur Web - Digital Creations </li>
+          </ul>
+
+            <h2>Compétences</h2>
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th>Compétence</th>
+                  <th>Niveau</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>HTML/CSS</td>
+                  <td>Expert</td>
+                </tr>
+                <tr>
+                  <td>JavaScript</td>
+                  <td>Expert</td>
+                </tr>
+                <tr>
+                  <td>React</td>
+                  <td>Avancé</td>
+                </tr>
+                <tr>
+                  <td>Node.js</td>
+                  <td>Intermédiaire</td>
+                </tr>
+                <tr>
+                  <td>UI/UX Design</td>
+                  <td>Intermédiaire</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page Contact -->
+    <section id="contact" class="page">
+      <div class="container">
+        <div class="main-content">
+          <h1 class="page-title">Contactez-moi</h1>
+
+          <div class="content-box">
+            <div class="contact-form">
+              <form action="#" method="post">
+                <div class="form-group">
+                  <label for="name">Nom Complet</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Adresse Email</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="subject">Sujet</label>
+                  <select id="subject" name="subject">
+                    <option value="general">Demande générale</option>
+                    <option value="project">Collaboration sur projet</option>
+                    <option value="job">Opportunité d'emploi</option>
+                    <option value="other">Autre</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Envoyer le message</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="content-box">
+            <h2>Coordonnées</h2>
+            <p>Email: siregaye990@gmail.com</p>
+            <p>Téléphone: 77 068 60 34</p>
+            <p>Localisation: Senegal, Dakar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2023 Mon Portfolio. Tous droits réservés.</p>
+        <div class="social-links">
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Navigation entre les pages
+      document.addEventListener("DOMContentLoaded", function () {
+        const navLinks = document.querySelectorAll(".nav-link");
+        const pages = document.querySelectorAll(".page");
+
+        navLinks.forEach((link) => {
+          link.addEventListener("click", function (e) {
+            e.preventDefault();
+
+            // Retirer la classe active de tous les liens et pages
+            navLinks.forEach((l) => l.classList.remove("active"));
+            pages.forEach((page) => page.classList.remove("active"));
+
+            // Ajouter la classe active au lien cliqué
+            this.classList.add("active");
+
+            // Afficher la page correspondante
+            const pageId = this.getAttribute("data-page");
+            document.getElementById(pageId).classList.add("active");
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

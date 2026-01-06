@@ -1,0 +1,308 @@
+ /* Reset et styles de base */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        line-height: 1.6;
+        color: #fff;
+        background-color: #000;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        flex: 1;
+      }
+
+      /* Header et Navigation */
+      .header {
+        background-color: #000;
+        color: #fff;
+        padding: 1rem 0;
+        border-bottom: 2px solid #ff0000;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #ff0000;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+      }
+
+      .nav-links li {
+        margin-left: 2rem;
+      }
+
+      .nav-links a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        transition: all 0.3s;
+      }
+
+      .nav-links a:hover,
+      .nav-links a.active {
+        background-color: #ff0000;
+        color: #000;
+      }
+
+      /* Sections principales */
+      .main-content {
+        padding: 3rem 0;
+        text-align: center;
+      }
+
+      .page-title {
+        font-size: 3rem;
+        margin-bottom: 2rem;
+        color: #ff0000;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .content-box {
+        background-color: #1a1a1a;
+        padding: 2rem;
+        border-radius: 8px;
+        border: 1px solid #333;
+        margin-bottom: 2rem;
+        text-align: left;
+      }
+
+      .content-box h2 {
+        color: #ff0000;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid #333;
+        padding-bottom: 0.5rem;
+      }
+
+      .btn {
+        display: inline-block;
+        background-color: #ff0000;
+        color: #000;
+        padding: 0.8rem 1.5rem;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: all 0.3s;
+        border: none;
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        background-color: #cc0000;
+        color: #fff;
+      }
+
+      /* Section Hero */
+      .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+          url("https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80");
+        background-size: cover;
+        background-position: center;
+        padding: 5rem 0;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+        color: #ff0000;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        max-width: 600px;
+        margin: 0 auto 2rem;
+      }
+
+      /* Section About */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        align-items: center;
+      }
+
+      .profile-image {
+        width: 100%;
+        border-radius: 8px;
+        border: 2px solid #ff0000;
+      }
+
+      /* Section Work */
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+      }
+
+      .project {
+        background-color: #1a1a1a;
+        border-radius: 8px;
+        overflow: hidden;
+        border: 1px solid #333;
+        transition: transform 0.3s;
+      }
+
+      .project:hover {
+        transform: translateY(-5px);
+        border-color: #ff0000;
+      }
+
+      .project-image {
+        height: 200px;
+        background-color: #333;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: bold;
+      }
+
+      .project-info {
+        padding: 1.5rem;
+      }
+
+      .project-info h3 {
+        color: #ff0000;
+        margin-bottom: 0.5rem;
+      }
+
+      /* Section Resume */
+      .skills-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1rem;
+      }
+
+      .skills-table th,
+      .skills-table td {
+        padding: 0.8rem;
+        text-align: left;
+        border-bottom: 1px solid #333;
+      }
+
+      .skills-table th {
+        background-color: #ff0000;
+        color: #000;
+        font-weight: 700;
+      }
+
+      /* Section Contact */
+      .contact-form {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .form-group {
+        margin-bottom: 1.5rem;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+        color: #ff0000;
+      }
+
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        width: 100%;
+        padding: 0.8rem;
+        border: 1px solid #333;
+        border-radius: 4px;
+        font-size: 1rem;
+        font-family: "Roboto", sans-serif;
+        background-color: #1a1a1a;
+        color: #fff;
+      }
+
+      .form-group textarea {
+        min-height: 150px;
+        resize: vertical;
+      }
+
+      /* Footer */
+      .footer {
+        background-color: #000;
+        color: #fff;
+        text-align: center;
+        padding: 2rem;
+        border-top: 2px solid #ff0000;
+        margin-top: auto;
+      }
+
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin: 1rem 0;
+      }
+
+      .social-links a {
+        color: #fff;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .social-links a:hover {
+        color: #ff0000;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .navbar {
+          flex-direction: column;
+        }
+
+        .nav-links {
+          margin-top: 1rem;
+        }
+
+        .nav-links li {
+          margin: 0 0.5rem;
+        }
+
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+
+        .page-title {
+          font-size: 2.5rem;
+        }
+      }
+
+      /* Styles pour cacher/montrer les pages */
+      .page {
+        display: none;
+      }
+
+      .page.active {
+        display: block;
+      }
